@@ -1,8 +1,8 @@
 [
   {
-    "id": "npl_auto_20261222_1",
+    "id": "npl_auto_20261225_1",
     "country_code": "NPL",
-    "date": "2026-12-22",
+    "date": "2026-12-25",
     "headline": "Should Nepal turn its hydropower surplus into digital wealth? - OnlineKhabar English News",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
@@ -23,9 +23,9 @@
     "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DMTY3T1ZBTmtkVkg3RzhnLXpQN2V5UldaWXlnSkZMSkV5clBIQ2JWN3l5cmdweWZoNVBmUkpLelljaEttOTdmZkg4azNKU2ZJS0d2a25tUy0ySU51dTJNUXBhMG1BNmVCX0FuTU9rb2hyd0QxUlUwbQ?oc=5"
   },
   {
-    "id": "npl_auto_20261222_2",
+    "id": "npl_auto_20261225_2",
     "country_code": "NPL",
-    "date": "2026-12-22",
+    "date": "2026-12-25",
     "headline": "Nepal\u2019s Current Economic Situation Report 2083\u2032 made public - Nepalnews.com",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
@@ -42,9 +42,9 @@
     "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSGNseWFQQUxTREY2bURQUGdBQTN0YW1nNFp0UWE1el8zOEd4NWd5UzVWN0NOa0UzVk9sTk8zR0dnNnRvNUZXS2phNGJVTV9zWmNNVUtydzV6QnF2X1l1c01LaHgwdE13YjRRU1hXZWw3aVBESGZ2UlVZZWwtNDBJRThTa1gxS2c4WTRVcnNUTkdDRDlVekY5Tk9OUDdveVRq?oc=5"
   },
   {
-    "id": "npl_auto_20261222_3",
+    "id": "npl_auto_20261225_3",
     "country_code": "NPL",
-    "date": "2026-12-22",
+    "date": "2026-12-25",
     "headline": "Social, economic agendas inside Ujyalo Nepal, Gatisheel, Shram Sanskriti manifestos - The Farsight Nepal",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
@@ -61,111 +61,54 @@
     "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOXlqVm5ZMDVNVGstdTNpSnZlbGFKa05rUmxlZWNHVndNdVZUb3ctR2I3X1dpbTktVW5ydVZqOU9DOER1dzlpTGNMeF9xYkN0MVJucl9WMjFHY0VOcVBxMm1DVDF5VVJQSFh5Zmxaekg0RzlRdXprU2hwNWMyX01WaktYbk1iQldTUTNyVm93a0o0VzJqdEVoTDViUXVydjg2ZWpCc0FR?oc=5"
   },
   {
-    "id": "bgd_news_trade",
+    "id": "bgd_auto_20261225_1",
     "country_code": "BGD",
-    "date": "2026-04-01",
-    "headline": "Bangladesh trade and competitiveness signal",
-    "summary": "Bangladesh's export and competitiveness environment is showing strengthening transition readiness, with implications for jobs, foreign exchange, and fiscal space.",
-    "channels": [
-      "industry",
-      "trade",
-      "exports"
-    ],
-    "linked_indicator_ids": [
-      "export_readiness",
-      "readiness_index",
-      "quality_jobs_index"
-    ],
-    "direction": "steady",
-    "impact_score": 7.4,
-    "source_label": "Curated weekly signal baseline",
-    "source_url": "https://www.worldbank.org/"
-  },
-  {
-    "id": "bgd_news_gender",
-    "country_code": "BGD",
-    "date": "2026-04-01",
-    "headline": "Bangladesh women and inclusion signal",
-    "summary": "Current labor and inclusion conditions suggest uneven translation from growth into women's economic participation and broader left-behind outcomes.",
-    "channels": [
-      "gender",
-      "jobs",
-      "inclusion"
-    ],
-    "linked_indicator_ids": [
-      "female_lfp",
-      "quality_jobs_index",
-      "inclusion_readiness"
-    ],
-    "direction": "warning",
-    "impact_score": 6.5,
-    "source_label": "Curated weekly signal baseline",
-    "source_url": "https://ilostat.ilo.org/"
-  },
-  {
-    "id": "bgd_news_resilience",
-    "country_code": "BGD",
-    "date": "2026-04-01",
-    "headline": "Bangladesh resilience and continuity signal",
-    "summary": "Resilience-sensitive infrastructure and delivery systems are still exposing development gains against climate and implementation shocks.",
-    "channels": [
-      "resilience",
-      "infrastructure",
-      "implementation"
-    ],
-    "linked_indicator_ids": [
-      "resilience_readiness",
-      "disaster_risk",
-      "implementation_capacity"
-    ],
-    "direction": "watch",
-    "impact_score": 6.2,
-    "source_label": "Curated weekly signal baseline",
-    "source_url": "https://sdgdiagnostics.data.undp.org/"
-  },
-  {
-    "id": "ind_auto_20261222_1",
-    "country_code": "IND",
-    "date": "2026-12-22",
-    "headline": "India Economy 2026: Strong Growth Meets Inflation and Tariff Risks - Industry Odisha",
+    "date": "2026-12-25",
+    "headline": "COP31 and the unresolved burden of climate action - The Daily Star",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
-      "industry"
+      "resilience"
+    ],
+    "linked_indicator_ids": [
+      "disaster_risk",
+      "resilience_readiness",
+      "clean_energy"
+    ],
+    "direction": "watch",
+    "impact_score": 6.1,
+    "source_label": "The Daily Star",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQckhRZXBuYnZwckFibzA5aElNZ2cxVjNIdlhJcXB2ZU04S0d6TjdObXZBVFNmX2xkZzJRRXNNZzNoWnRneEJWeklYazF5X0lDM21PYzdyZF9jblhfcWRheWwwVnQteGlYM21MYUdRMkh5ZHlCZlVkNGlxbVJOQjdKWFVqeVB3NXBYaE1Lb2pzX2hidzgzd0RYVUlMLWhRQUp3bkxYUEoyeUkyNTNjRWhxU2xDM0FuQQ?oc=5"
+  },
+  {
+    "id": "bgd_auto_20261225_2",
+    "country_code": "BGD",
+    "date": "2026-12-25",
+    "headline": "Shrinking factory jobs threaten women's economic gains - The Financial Express",
+    "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
+    "channels": [
+      "industry",
+      "jobs",
+      "gender"
     ],
     "linked_indicator_ids": [
       "manufacturing_share",
       "export_readiness",
-      "quality_jobs_index"
-    ],
-    "direction": "positive",
-    "impact_score": 6.8,
-    "source_label": "Industry Odisha",
-    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmdoUmprX0xaYTdSLVpnTFczNEh2Q0pkanNjMXdqbEgtWHhiUXZwS0tQcmlLTDd0Y2xzdURmVTZ0bjNPcWp4eWRQVWVXUWRZRGFVOHRhNVhfNV9yUFhCQkdYekxKZ083dHR4bnFFMUlnUWRaRzNHMmFuei1XOFFVWjNWUWttdXkwaVE5Vml3RElCaTlybW1fVm5OVFZqbzRkSjI2VQ?oc=5"
-  },
-  {
-    "id": "ind_auto_20261222_2",
-    "country_code": "IND",
-    "date": "2026-12-22",
-    "headline": "India\u2019s economy in 2026: 5 big wins & 5 challenges shaping growth outlook - BusinessLine",
-    "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
-    "channels": [
-      "industry",
-      "jobs"
-    ],
-    "linked_indicator_ids": [
       "quality_jobs_index",
-      "export_readiness"
+      "youth_unemployment",
+      "informality",
+      "female_lfp",
+      "inclusion_readiness"
     ],
-    "direction": "positive",
-    "impact_score": 6.9,
-    "source_label": "BusinessLine",
-    "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa1dvbEZCbnpXMG9ySGFFVVVfOURDbC02SHdSVEFPUW1ZOE9CVi1ROUJCaXA3ZGYxUk5yZjcxck5UaW94bHRIUXBSclhMN1FiUjNmOWhtVWxKUzVaV05zLXVGZFpFS21fV3VSdVN4dHN0MVRGYzZPYW1sUUJ1bEdRNHRYTFdkRDVXUmoxbVZBMjF2eXNaUUxWbk1Tdy1ZdUdUcDE0cFhibExiblpzV0E2eEhkWV9FZ0Mya2tIUmlsMnVjSWcwbTVBTTlXd2hjalnSAdYBQVVfeXFMTmZPVFBCVjBjN1pSTDFCZ1cxYmwyZkVxQzVidXp5T1RkODhQRmMwV1dvMUJOMkkyVm5DSFJhV0ZRXzFZekxMTEFwLWF3czJqM2xBaXgxQm04akdPQnRiUHYwVWdNSEJuOGtWc2dBNl9xUGJkUTNkelJTVHJTU3Q4M0RyTGlvRHFJelNxSGQtMzhDb0NZdF9XUDI4VGlUeERoN2xuV2FYMkIyak1ZRm9nWEdnNm11RC1PTlgzYVdKLTZHV1lqcDM0QVdzdy1COE5RZVU2a3pudw?oc=5"
+    "direction": "watch",
+    "impact_score": 7.2,
+    "source_label": "The Financial Express",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ0dvb0ZCMkhHMDVvQUl5eWdUTEJvQzVhc0NheG5ITHgwZV9BM1E0RGxjOW51aDZEalpsdy1GTzc1N2E2U1RPenYwSW52Ym1hT3ZiUFRGRjVrUkdFaTRfal9vVnAtZ1JSc251Rm43NWhZS1BzTEVPS0htSGJGWFdKX3NJalFSeHlKRi1tN21TTGFHSmwwNGtpNlJOR01acWkxRW90ZTVQRk1aZ0pEYWZkeldUQWNyUdIBwgFBVV95cUxPb2FxWU90VzBHRjQ3RnJ6S0M5TnAydkhJUnY2OWtBUUpXTklGd3VjMG5xM2NlNlJNYUMxM3BMR2Jod0FMX2FLS2NBRHpvdVpQS3V1NzJ3dmtleVpMTTRRNHF4V01mTDdhYnMtWmF3VzNfaWtuTTdQeXZ5VG1jOHpiU052NmJhc1NvcXJQUm9JV0lzaTZGRVEtN0ktLUxiX2c0WGc3eGVEcjZIX3p1OTUzNkI3MmJoNFZGMTN0TXhRTldxQQ?oc=5"
   },
   {
-    "id": "ind_auto_20261222_3",
-    "country_code": "IND",
-    "date": "2026-12-22",
-    "headline": "Economic Survey 2026-27: GDP is growing, but are enough jobs being created? How to read unemployment, infl - The Economic Times",
+    "id": "bgd_auto_20261225_3",
+    "country_code": "BGD",
+    "date": "2026-12-25",
+    "headline": "Can Bangladesh create ten million jobs in five years? - Asia News Network",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
       "jobs"
@@ -177,14 +120,90 @@
     ],
     "direction": "watch",
     "impact_score": 6.1,
-    "source_label": "The Economic Times",
-    "source_url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOV183NzgyWE9CSWNzS2NvZUcycTV5enVodzdTTFhLek1xVThXWk8yMWdpZDNCenNGTGNfTjNfMEZiMzZzVEo0dm5oN0FCUGJNWkNLaHhzX24tQnNnTVk5cnViRDRjU3JEYW14cWVnWTlvU19pemlHd2p6OU1UQ1lpZTIxanF6MjZ6RDlLNElidVk2NkY1UDFWNE5uQTBhODh5eXJmTG1VTmlBQngxNWp0X2xYWlFDWE1zTFpSNV9sYmxpejkxM0tKQUQ4QkZuclBVU29OcWZoTGw5eFpTQWI3U1V4X0pvRjdWSDdMc3k2eHdDVl92Ty0wQVIzSEJGRFR3NEltVHVwVm1uTEZfbU1DRVQtX1Nqam1hRWtrTjZfY0dkclpTWVcyVEpBaS1WQkRWUWFTTWN5Q3FhRFIwMUc5LVdCLUJJM0NaMldUWl83RkZDMXl4UVNINXBrUjNSVUs3aWt6YTI1a0RtRUJmWXZjcTFR0gH3AkFVX3lxTE5NTGRPLTFMVGR4MEtpdU5xNmZ1eG5ibzY0czNLZ2x0ZUVBeDVnTWVPZ1ZfNTNxR2JrOW83RDBZM0RjU2hndTI4SzJIcGhld0JrUWMzT19USVNRRGxTOWUya0Z5Sk5qUFc3dUw4MWlVZTNVZkhIeUhQNHN0SG8tRGpwV21lNTl2OWRtVW81UG12em9hTmNZSXR1eW5yV0RxMDE2V0xPcVFfLVgzaDZNcGc1cUNyWWtNdVpYU1g0Z3BwbFZtMWpsM0RGMUtiVGVtR1dWeUt0QUppUG4tZVdvNURQWkZzN1VWUTl2cTZuLUhxTHdlWnYwSmJ4V05yUU9lbFl1RHZuVDBSd1VPUVV3QXBBUUYxUkdkTVdxUWtPZG5VS1FFYW1ic01ZaFVyYl90LU1uM2VpU3FReTZKNzhjS05JcEc3d1JiNGhRd0ljUGg2UFFMZFpGMVlxYzFFeFZ1X1Z0U0VoOF8yRzNGbVg2WHBaSmo5T2tsQQ?oc=5"
+    "source_label": "Asia News Network",
+    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZjNpNm9sN0Y4MXlPOXBBeG1BZkVwODRHVXIzdDF4R2twbkI4eWJiVDZSaHB2T0ktWlh6TUlraHRCSVk3S09zcVdEUGVmRUt1a2dOckNNdnFmYUZYaExETVF2bWJSM2lwbzY4UzNsR0lHcS1hekF6WnBvM2xfODVRRnBNQ2g?oc=5"
   },
   {
-    "id": "ind_auto_20261222_4",
+    "id": "bgd_auto_20261225_4",
+    "country_code": "BGD",
+    "date": "2026-12-25",
+    "headline": "Bangladesh eyes $5b trade with Brazil by 2031 - The Bangladesh Today",
+    "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
+    "channels": [
+      "trade"
+    ],
+    "linked_indicator_ids": [
+      "export_readiness",
+      "readiness_index",
+      "transition_risk"
+    ],
+    "direction": "watch",
+    "impact_score": 6.1,
+    "source_label": "The Bangladesh Today",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GclNaX3dBYlFZbElYcXRSOG4xd2lqSi0xdDFTUmxpbTVlMXpaYzRSaTdjR2EyV3RnSXBCM3dzcnBRLUI4RGIyNWdtUUJYbUx4cWtHRW5ZblFCLW5IOFkxeVJFcU94VWM?oc=5"
+  },
+  {
+    "id": "ind_auto_20261225_1",
     "country_code": "IND",
-    "date": "2026-12-22",
-    "headline": "Private capex and exports to sustain India\u2019s growth momentum, say ICICI, IndusInd Bank economists - bfsi.economictimes.indiatimes.com",
+    "date": "2026-12-25",
+    "headline": "2026 twist: Two numbers nobody saw coming rewrote the India story - The Economic Times",
+    "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
+    "channels": [
+      "industry",
+      "jobs"
+    ],
+    "linked_indicator_ids": [
+      "quality_jobs_index",
+      "export_readiness"
+    ],
+    "direction": "watch",
+    "impact_score": 6.7,
+    "source_label": "The Economic Times",
+    "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQzRvSElRaGtmMGlDM2lZN3FUZ1BnSGVkX2RZRFZ4VFN5bnF3WDhXX1ZnbG1xM3pKeWRNR2o5TW9xNG1YZVFuMUxCRHZ3RDZHYTlockxxdERzdGJ1ampYcWFEbk1rZ3FpdVh1YkRta0p6WkhHeDJOdHg5XzZZSUZQMmtUSUxMT3FXUWZ3VTlxUjE3MmdPRnhkdDlTcTMyVFpsVHl1YkVuLURNeVpuTTRZT1c1X3Nrd3BYS1hMT0JhcjlIR1hWVUM0VGNrUDhqdk1TZG9feUtxQVNHUXZXNGpWQ2E2VkVEcGNKYnJJT1ZIaUdqOHlRbnF4QTBRV1dEdGNqeHI5R2k1RkZuZ9IBjwJBVV95cUxPYVkwMkFNUm8yb3VIdWo1RHlKeHpWTVl3Mjc4dm9CV0s3dEZZLTlISEowaVpkRGNjOWtrdW15aUViM1FiMk45ZTVpaklXYmlSUWZSWjBvcW9tSDUzWWZKZHpnazA3aW90WDNyNjlOOVlPQ0dzbmJoUUNLaF9TdUpUOGJiQlJaS0t6QTE5WG1YNXFEdnlic0h5Mld6WUFRc00xTUpfZk5XcjdmVlF6N1dUdjZaeVRzNmRXekt6UFJVWkJWNzlqdHpUTkpwSjBFX1BBMHNFaXlrYXlTTUl4Rml5ai1GdDJpU1Z4RGxzSnowX0tSUkZhY0dqZTV3WHZFWVVZV1RDVjE3YWdBMDlGZjFn?oc=5"
+  },
+  {
+    "id": "ind_auto_20261225_2",
+    "country_code": "IND",
+    "date": "2026-12-25",
+    "headline": "India's economy in 2026: The growth story, pressure points and numbers - Firstpost",
+    "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
+    "channels": [
+      "industry",
+      "jobs"
+    ],
+    "linked_indicator_ids": [
+      "quality_jobs_index",
+      "export_readiness"
+    ],
+    "direction": "positive",
+    "impact_score": 6.9,
+    "source_label": "Firstpost",
+    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcnVZTnhKeUhqb1V0bFFHSDdGRDRRdVQyTHN4WDZHLV9jNS0tMUZ6UmlRX01zVXJ5cXFnUzdCVjVTMDRWNG9VNXZTQ3NMSHliQlUyQjZqSW5XMDBrYXp5aHZ3RnU0TjFYZmNVNER3REVwRVZHYl84SmVJYUZxV0VQMmVXNTlzX3N4MTc2Ry1wZV83cXBlb0pnWjIxVEFPOFF0ODMtdHVkQk5SbURf0gGyAUFVX3lxTFBodXI0dy1SS2dkdHhDWTNQbElzV0RDUnpDU2RrTTREYXQzdDVLZnIzUHBSaWdvLUZkb3RSejZBYTFQRHRiLUxfVTZQOVR3aWVRRXpka1Qtc2ZRSE9ITUh2eDBzdXZzcHpNa3N5X0lpZ1RNeEd2WkZaQjRnNzVOYUo5eXgybnJxSDhaYVJJNlByY0xJVFZPM2RoWFFVcU9YRW1xMVJCNFRkNWxOdC1zcThOQnc?oc=5"
+  },
+  {
+    "id": "ind_auto_20261225_3",
+    "country_code": "IND",
+    "date": "2026-12-25",
+    "headline": "Economy of India - Britannica",
+    "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
+    "channels": [
+      "industry",
+      "jobs"
+    ],
+    "linked_indicator_ids": [
+      "quality_jobs_index",
+      "export_readiness"
+    ],
+    "direction": "watch",
+    "impact_score": 6.7,
+    "source_label": "Britannica",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SS2pBNG9wV0pOcy1CUHpzWng3WGZEc0h6RHVodi1UUE81NWhZZ2JmTWROR0IzZTBHQXZUdUJyMTlfVHlXMFBneW1VcjVfNnl2Wmlnb1FubWh6SkctX3c?oc=5"
+  },
+  {
+    "id": "ind_auto_20261225_4",
+    "country_code": "IND",
+    "date": "2026-12-25",
+    "headline": "How India sailed through the Iran war, oil prices and global trade tensions to clock 8% growth - Firstpost",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
       "trade"
@@ -196,13 +215,13 @@
     ],
     "direction": "positive",
     "impact_score": 6.3,
-    "source_label": "bfsi.economictimes.indiatimes.com",
-    "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeDJKd1ozVkcyQzFsa2NGemk3VzBaTEdOZWhkSEZjamZXNlZLWF84WGhxQUZuVE1QUFZaTGpLdTBlRVgzNVF6bEROSE1rX1BqWVZHVDF1S0hlcUVNNG1IVWF6a1hjUldvOXhBcXV0bnEzeGU3WVl5Z3Rvb0ZEQWtwbkNFdGdGdVdaT3dvOUFEeEVEdjFJS2R2THBSQVp1MjFkQTU2V1lsRU1tZDBiWHRDZUh6VWlocXFWNXlfVTlLcnE5NDhUVDFXXy1yNFFjbHE1NzJ4cTkxT25NdmJNVVJCM1FwYUVBZTdsTFZ30gHwAUFVX3lxTFBhM3B2cXhlbGRfcndEVjdQR2Y4ZEx1a1VLb1dhR0tYSENGMXJFbWpYaUpmcEJ3YnZPbHNuT3FSY01PbFIyYTNXSW9GZWY5RmtSdnZEY1doN194c3pWcEdYdS1KX2VKN1lMLWdOYktxSklQNlVlakJVVkx0ZHo4enRYN2pFc0lxRWNyQlU0WGNBWV9iNjdZT0VEY09DeDhFVmFaUm5RQTB2ZjNZU0JFYzVVaWo2LWtWMjdsMXRJbXo4b1V0NFpCb2d5Q3dXVmg5eDZYbUNEM05wVVp1elVUZUpMVGduSTBXTGotdXVkSlF3NA?oc=5"
+    "source_label": "Firstpost",
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY1dIRDR2RTBOVG5BbDRBS3dqSkR1QTJLeDVmQkZvNEFkc1BMNmFaZUZ0NU5QcVVvOVViUDd2bnRaTUlBbzdoTV8zdWp3a05CbnpmeFNub0hVY0ROYnlWdWZtUVhWeFFUS2UtLVQ0R09neUlZWEJzSm5xM1Z6Zi1DLTJNNkRyeTI2SkJjZ2F5TWNxa1RMNExrTUZmUUdfWHdkR3ZjWkhCak5JQlVsNjc2TEpMYmtFelRtOFRQSNIBwgFBVV95cUxQNDA3SXcxVXh5QnVLeGxRd3NYOXJmT2xqNXQ5bmJ0Uzc5TXNjTnYyOEtPQjVsRzlIeDZNcXQ5cGNlbDV0X2pVbWlHQTRIQXpEUW1fSi02cy1aRmdNRm9OcHduUkdmYVNjbkdFeTZFZ195QVl6TVdCT01BZlFoUXBKU1M4bnF3NXo4ZFdOcF9wM0NmNi1tWlkxUW9iTU9DRzc4UVc3U01oYUh5ZGNVN1JmR0ZpdnR0UXpGOFRZYU9sQWk5dw?oc=5"
   },
   {
-    "id": "vnm_auto_20261222_1",
+    "id": "vnm_auto_20261225_1",
     "country_code": "VNM",
-    "date": "2026-12-22",
+    "date": "2026-12-25",
     "headline": "Southeast Asia quarterly economic review: A stronger growth pulse, an uneven recovery - McKinsey & Company",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
@@ -219,9 +238,9 @@
     "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa2VLay02a3U1UnFDWmZpbUw3TGlYSU5ydGtDWW5kT0NrbVVDVzU0MXVENG9fYlNXaVFMT1lfYjdFbnpZRkhqcS0tTkNkbUFGazktNnpIa0pZa0hxaUZnOTZpWHE5VEJhVnRic0xZU2Rvd2FrS1RoQXd0ckl0U0xieUZyeHlmRWZCcjNsTTNsazZ2QzlRUnNLcmYteC1oMUE?oc=5"
   },
   {
-    "id": "vnm_auto_20261222_2",
+    "id": "vnm_auto_20261225_2",
     "country_code": "VNM",
-    "date": "2026-12-22",
+    "date": "2026-12-25",
     "headline": "Vietnam Manufacturing Tracker: October 2026 Update - Vietnam Briefing",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
@@ -238,9 +257,9 @@
     "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mZ1VCZm1Wd3NkYk5sOHJIYVFUWWR0eGliUks2Wmw5enpaaTR2ZnRsRUhxbEFXWU5FRmdrYk9SVHhfX2dGSWhRZm9yc1B6cHMxZ01OMTlHeGxxR1lCRmwxeEdiVWNRUlVPMXV5ZFRmNThZSkp6VkxhYjhLb3dfdw?oc=5"
   },
   {
-    "id": "vnm_auto_20261222_3",
+    "id": "vnm_auto_20261225_3",
     "country_code": "VNM",
-    "date": "2026-12-22",
+    "date": "2026-12-25",
     "headline": "Vietnam's future growth depends on developing high-value companies - Nikkei Asia",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
@@ -257,9 +276,9 @@
     "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkY0V0hNRmNzWWpxS2ZubEdOdF8zSDdxRnJ2V2hGTkc3S09GNzBZTFZTMFFNN3RZWmFLTWZJU0RhX1hlc3pjSE5NSnd6a1habjZfVU9qWlJsNVhPc3p4MkNXTkNRczdKdklEbElnUEtFLTB2X2xHY1B2czBQSUQtVXJ0cWlteEpMRTY2bjlfanhWcHJGSktFTktuaEpuZ3M?oc=5"
   },
   {
-    "id": "vnm_auto_20261222_4",
+    "id": "vnm_auto_20261225_4",
     "country_code": "VNM",
-    "date": "2026-12-22",
+    "date": "2026-12-25",
     "headline": "Vietnam Is Set to Overtake Indonesia in GDP per Capita. What Comes Next? - Digital in Asia",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
@@ -276,28 +295,9 @@
     "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HUjRCQWhGZkFfYzVsSWJzMkF4dF9sLUJfUzRqR0JpVjUyX1F3RHk1bTVZQmhyWVBrYnp2Qk1aQlpKODhYYWxHU1BOUG8wOEprWTRGQTZQci1DaXFqSkJuRGZuUmdaM2JmRG1xZWdRd19nV2kzUkRF?oc=5"
   },
   {
-    "id": "idn_auto_20261222_1",
+    "id": "idn_auto_20261225_1",
     "country_code": "IDN",
-    "date": "2026-12-22",
-    "headline": "Indonesia has all that it takes to move up the value chain - Atlantic Council",
-    "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
-    "channels": [
-      "industry",
-      "jobs"
-    ],
-    "linked_indicator_ids": [
-      "quality_jobs_index",
-      "export_readiness"
-    ],
-    "direction": "watch",
-    "impact_score": 6.7,
-    "source_label": "Atlantic Council",
-    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY1dRTmV1VlNubFN6b3pDQkpmMU9wSVJoUThFM2xjNERyNmlOY2JFYkFBRXp1dEp0N0hLM2g2ZjB5clpTVHFueDdzTjhHSGtpdkI3ZWt0MGxQVUpMVDNsMEF0LU5IR3Z5X1hMY3dUZ2xXeFhmZ0dCXzFFV1M0OFUxakw1Sl93RUlBUFR2dHNwZGMxc3pyZjNmUmFFM2c5cTZSeTNjQUVZRzNUdU51Y2s1UQ?oc=5"
-  },
-  {
-    "id": "idn_auto_20261222_2",
-    "country_code": "IDN",
-    "date": "2026-12-22",
+    "date": "2026-12-25",
     "headline": "Algeria: Using Hydrocarbon Revenues and Fiscal Resilience - World Bank Group",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
@@ -318,28 +318,47 @@
     "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORGNqVzVoQXBmY2h4T3Z3OWZPRXhiUFVyLU0yb2o1c0M1dVp1QU5Ccl9PQjVfTjNnaGZmXzUtOENQTHZERGpKWFFvbDhRNXFWX280R2VZWUlOcmQzQzAwRERqT2RJMUFUTmYzVURmUmh6ZkhEQUxuVnNKZFJBM1dTUFJBbE0zd2EzWWRjOVlrcVpIODByOTZXblFfcHZBQm8zQzBHVHB4OWpJdWFWWXpwejlEcWZ2QQ?oc=5"
   },
   {
-    "id": "idn_auto_20261222_3",
+    "id": "idn_auto_20261225_2",
     "country_code": "IDN",
-    "date": "2026-12-22",
-    "headline": "R&I maintains Indonesia's BBB+ rating, citing economic resilience - IDNFinancials",
+    "date": "2026-12-25",
+    "headline": "Indonesia has all that it takes to move up the value chain - Atlantic Council",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
-      "resilience"
+      "industry",
+      "jobs"
     ],
     "linked_indicator_ids": [
-      "disaster_risk",
-      "resilience_readiness",
-      "clean_energy"
+      "quality_jobs_index",
+      "export_readiness"
+    ],
+    "direction": "watch",
+    "impact_score": 6.7,
+    "source_label": "Atlantic Council",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY1dRTmV1VlNubFN6b3pDQkpmMU9wSVJoUThFM2xjNERyNmlOY2JFYkFBRXp1dEp0N0hLM2g2ZjB5clpTVHFueDdzTjhHSGtpdkI3ZWt0MGxQVUpMVDNsMEF0LU5IR3Z5X1hMY3dUZ2xXeFhmZ0dCXzFFV1M0OFUxakw1Sl93RUlBUFR2dHNwZGMxc3pyZjNmUmFFM2c5cTZSeTNjQUVZRzNUdU51Y2s1UQ?oc=5"
+  },
+  {
+    "id": "idn_auto_20261225_3",
+    "country_code": "IDN",
+    "date": "2026-12-25",
+    "headline": "Secure jobs key to young Indonesians family plans: researcher - ANTARA News",
+    "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
+    "channels": [
+      "jobs"
+    ],
+    "linked_indicator_ids": [
+      "quality_jobs_index",
+      "youth_unemployment",
+      "informality"
     ],
     "direction": "watch",
     "impact_score": 6.1,
-    "source_label": "IDNFinancials",
-    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnJzWmdVWW9tU1JnQVVjZExUVzJ3UFZWejNReUQtMDZmTzJlTVdjNFNmVzNXRlVJbGJDWFpSMDUwZXc5aGh3SnNQZ1VWdmVfU0ZMX1EzeDVMbWdFQjdpdWkyZmxDS1UzekVGVUc1aVhfMjVFa05mMDllcW12Y0FMdzBYNndJOHd4dkRHOU1wenRLdGEtTTJPa3hHNHBybUpBdU05SA?oc=5"
+    "source_label": "ANTARA News",
+    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUZnb0Nha1hrZ2l6eVhaWlRmYkk0Q0JLX2JTd2d3NzZSUnZ2ZVAxM3NCUS12VnNWSmN0b2ZCYTRNX2ZhdkxmTFU1ZUNMdVY1cGExU3l0SDUwLXJreXl4cHNzRExudkE2THNhWGY5UC16RXBBZGtkXzhUNjZaQ2h4OHVhdk0yQkZJejlEYy1uUXIyU1VkdXEzbFF4QWxnVHfSAaQBQVVfeXFMTktEeEVQczd3X3VPRnZDUkFVVHdObkhjYkhtXzdYNVJGNE9CMU9CQkJNVGFkT0Q2YVZjTWlNRF9UaEhacDF2SUhIakdKWFVsTjM4dWVxVThva0NoemJjSWo2ek9PMk9vd1RsemZQcU4xTW5KSzJCdDNTNU02UmhQY3c3MHczcXBmajNpd0d4RXlHRTE2VUlfS0h3cmhMbnRXNzN6RG8?oc=5"
   },
   {
-    "id": "idn_auto_20261222_4",
+    "id": "idn_auto_20261225_4",
     "country_code": "IDN",
-    "date": "2026-12-22",
+    "date": "2026-12-25",
     "headline": "Charting the Global Economy: Job Growth in US Tops All Forecasts - Bloomberg.com",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
@@ -356,9 +375,9 @@
     "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmJTYmozcExtUWJtMkNhTF9PdV9NNEV6SE1wR2Y1THVLd1ZlXzRCWDdzQ0psNGh5YVJYY0IxcHZMOWFHMXRZYmNCcEVXeVBxaUVDRkdOZ0lNQlE4NDJfeDliaVZueTBiQTBrYmdHQkl3YXFoUTJuX2dEMWJfdkVtNkNqVjBfNzZqYWlSbV84UENfNUtHczBQQy1IQ19fcHM2NXZjcGE3NmpxWndLd3BDRDFnU0U?oc=5"
   },
   {
-    "id": "tha_auto_20261222_1",
+    "id": "tha_auto_20261225_1",
     "country_code": "THA",
-    "date": "2026-12-22",
+    "date": "2026-12-25",
     "headline": "Thailand Economic Monitor February 2026: Advanced Green Manufacturing for Growth - World Bank Group",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
@@ -375,28 +394,9 @@
     "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaWhJU3E4eHdhY0hmOXJGY25FVThyWldScmpUbXZ0ZjM4cHBHdHBxSHg5emxFZTVzVFN0RGI5UG5xUnc1U1doWkhweU9TdXQzUFVsZUJuVU9FUjJMbjQxdXk1emxWVmFpMEhXUDlZcExaRnJ1M0trU1R4N0pyeXZnTXBPUmNCeV9kZmp4NE9sWnFVRzRpUnFzaE4tNXUxZHN6RGhkT2Q1a01IcktmQkhoYmpTTEpDcVNnWUQ5QWZHX0dyOXYtaUxUTWVDVlFTbFZYQWdj?oc=5"
   },
   {
-    "id": "tha_auto_20261222_2",
+    "id": "tha_auto_20261225_2",
     "country_code": "THA",
-    "date": "2026-12-22",
-    "headline": "Chinese tourists avoid Thailand amid fears of floods, kidnapping and scams - South China Morning Post",
-    "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
-    "channels": [
-      "resilience"
-    ],
-    "linked_indicator_ids": [
-      "disaster_risk",
-      "resilience_readiness",
-      "clean_energy"
-    ],
-    "direction": "negative",
-    "impact_score": 6.4,
-    "source_label": "South China Morning Post",
-    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaEl3SmtfaHFNMURPVUJlczBnQVowYnRhTkRMSHRodmd2R3hSRDgyZUgwVGZSMEZtcUk4anNHOHFQYVVBVGt4OUVLRHctZ05oNVdwcTJyOVBTbmhGZTRSUUZiMDlOY2w1U3pGX3o0dUlueW9rY1E2THFZOWZMektlRzhXdXcxVHlrNlI3SktNVUxiYm4zdEhpODJvM3ZxaW53NGY3bHZLVUNFYS1SUWZpN2IydDdObHJoRGN5MnpXVTZRYTlDcW5ITzlXVTJBN2JpdC1Vb9IB1AFBVV95cUxOUWx6b2sxX0xuSXJGSVlIa1o2T2VfcE9PYktseHRISHYtQS1paE5ycjdHbTBTbTduei1pTm51UkZ5ckRXY0RBTmtOZHd4MUxXRWd6RjFMbEZEWFdMSkdPdlk4OXZzNzdNb25RNEh3eHRzMG9DckxkV3c5R2xHbW9EQm1YOWdmVTVhZTBReWdsREExdUUxV0VQSWFTb1dXQW1VdkM3TVlIYk12ZnozVTZFdDNRTTVHUG5weG1zS2FFempLQURxcTBZS1NFdHRZSC03WE5ERA?oc=5"
-  },
-  {
-    "id": "tha_auto_20261222_3",
-    "country_code": "THA",
-    "date": "2026-12-22",
+    "date": "2026-12-25",
     "headline": "Thailand\u2019s Tourism Comeback Slips Further Out of Reach - Bloomberg",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
@@ -413,9 +413,28 @@
     "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRTFVb0hiTzY1dzZvWW9id2FWMmhodGVxZmxjanl1S0J1dXRFcTFmcXNGd0tFWmh0MENLSDk2UWtaR0hremtGVk14aHV6aFdjamhYYmNJc3diU1BOWHY1UkpPTGxPbkhQc3lBRXNuV1BhZ21LU3BtUTJTcFprYVREc21rcmpjbl9rNVZWUXR6dnhndVlfRURjVVJ6TFcwODZUQjlJSHlxcEU?oc=5"
   },
   {
-    "id": "tha_auto_20261222_4",
+    "id": "tha_auto_20261225_3",
     "country_code": "THA",
-    "date": "2026-12-22",
+    "date": "2026-12-25",
+    "headline": "Chinese tourists avoid Thailand amid fears of floods, kidnapping and scams - South China Morning Post",
+    "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
+    "channels": [
+      "resilience"
+    ],
+    "linked_indicator_ids": [
+      "disaster_risk",
+      "resilience_readiness",
+      "clean_energy"
+    ],
+    "direction": "negative",
+    "impact_score": 6.4,
+    "source_label": "South China Morning Post",
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaEl3SmtfaHFNMURPVUJlczBnQVowYnRhTkRMSHRodmd2R3hSRDgyZUgwVGZSMEZtcUk4anNHOHFQYVVBVGt4OUVLRHctZ05oNVdwcTJyOVBTbmhGZTRSUUZiMDlOY2w1U3pGX3o0dUlueW9rY1E2THFZOWZMektlRzhXdXcxVHlrNlI3SktNVUxiYm4zdEhpODJvM3ZxaW53NGY3bHZLVUNFYS1SUWZpN2IydDdObHJoRGN5MnpXVTZRYTlDcW5ITzlXVTJBN2JpdC1Vb9IB1AFBVV95cUxOUWx6b2sxX0xuSXJGSVlIa1o2T2VfcE9PYktseHRISHYtQS1paE5ycjdHbTBTbTduei1pTm51UkZ5ckRXY0RBTmtOZHd4MUxXRWd6RjFMbEZEWFdMSkdPdlk4OXZzNzdNb25RNEh3eHRzMG9DckxkV3c5R2xHbW9EQm1YOWdmVTVhZTBReWdsREExdUUxV0VQSWFTb1dXQW1VdkM3TVlIYk12ZnozVTZFdDNRTTVHUG5weG1zS2FFempLQURxcTBZS1NFdHRZSC03WE5ERA?oc=5"
+  },
+  {
+    "id": "tha_auto_20261225_4",
+    "country_code": "THA",
+    "date": "2026-12-25",
     "headline": "Tourism alone can no longer carry Thailand\u2019s economy, former TAT chief warns - Nation Thailand",
     "summary": "Automatically refreshed headline tagged into policy channels and linked indicators for twice-weekly momentum monitoring.",
     "channels": [
@@ -432,74 +451,11 @@
     "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5td0dOY1R3OTc5ajliT194WW5QMklabUxFdXJXcG03STctUkJkOEpfTnRUTEhQS0ZZSlB6dEJDbEFjaURsYjRiU1lZQ3VCUzhMTDJFT1NqTHJXa2hEZURFT19n?oc=5"
   },
   {
-    "id": "khm_news_trade",
-    "country_code": "KHM",
+    "id": "mdv_news_trade",
+    "country_code": "MDV",
     "date": "2026-04-01",
-    "headline": "Cambodia trade and competitiveness signal",
-    "summary": "Cambodia's export and competitiveness environment is showing strengthening transition readiness, with implications for jobs, foreign exchange, and fiscal space.",
-    "channels": [
-      "industry",
-      "trade",
-      "exports"
-    ],
-    "linked_indicator_ids": [
-      "export_readiness",
-      "readiness_index",
-      "quality_jobs_index"
-    ],
-    "direction": "steady",
-    "impact_score": 7.4,
-    "source_label": "Curated weekly signal baseline",
-    "source_url": "https://www.worldbank.org/"
-  },
-  {
-    "id": "khm_news_gender",
-    "country_code": "KHM",
-    "date": "2026-04-01",
-    "headline": "Cambodia women and inclusion signal",
-    "summary": "Current labor and inclusion conditions suggest improving translation from growth into women's economic participation and broader left-behind outcomes.",
-    "channels": [
-      "gender",
-      "jobs",
-      "inclusion"
-    ],
-    "linked_indicator_ids": [
-      "female_lfp",
-      "quality_jobs_index",
-      "inclusion_readiness"
-    ],
-    "direction": "steady",
-    "impact_score": 6.9,
-    "source_label": "Curated weekly signal baseline",
-    "source_url": "https://ilostat.ilo.org/"
-  },
-  {
-    "id": "khm_news_resilience",
-    "country_code": "KHM",
-    "date": "2026-04-01",
-    "headline": "Cambodia resilience and continuity signal",
-    "summary": "Resilience-sensitive infrastructure and delivery systems are still exposing development gains against climate and implementation shocks.",
-    "channels": [
-      "resilience",
-      "infrastructure",
-      "implementation"
-    ],
-    "linked_indicator_ids": [
-      "resilience_readiness",
-      "disaster_risk",
-      "implementation_capacity"
-    ],
-    "direction": "watch",
-    "impact_score": 6.2,
-    "source_label": "Curated weekly signal baseline",
-    "source_url": "https://sdgdiagnostics.data.undp.org/"
-  },
-  {
-    "id": "eth_news_trade",
-    "country_code": "ETH",
-    "date": "2026-04-01",
-    "headline": "Ethiopia trade and competitiveness signal",
-    "summary": "Ethiopia's export and competitiveness environment is showing pressure on transition readiness, with implications for jobs, foreign exchange, and fiscal space.",
+    "headline": "Maldives trade and competitiveness signal",
+    "summary": "Maldives's export and competitiveness environment is showing pressure on transition readiness, with implications for jobs, foreign exchange, and fiscal space.",
     "channels": [
       "industry",
       "trade",
@@ -516,73 +472,10 @@
     "source_url": "https://www.worldbank.org/"
   },
   {
-    "id": "eth_news_gender",
-    "country_code": "ETH",
+    "id": "mdv_news_gender",
+    "country_code": "MDV",
     "date": "2026-04-01",
-    "headline": "Ethiopia women and inclusion signal",
-    "summary": "Current labor and inclusion conditions suggest improving translation from growth into women's economic participation and broader left-behind outcomes.",
-    "channels": [
-      "gender",
-      "jobs",
-      "inclusion"
-    ],
-    "linked_indicator_ids": [
-      "female_lfp",
-      "quality_jobs_index",
-      "inclusion_readiness"
-    ],
-    "direction": "steady",
-    "impact_score": 6.9,
-    "source_label": "Curated weekly signal baseline",
-    "source_url": "https://ilostat.ilo.org/"
-  },
-  {
-    "id": "eth_news_resilience",
-    "country_code": "ETH",
-    "date": "2026-04-01",
-    "headline": "Ethiopia resilience and continuity signal",
-    "summary": "Resilience-sensitive infrastructure and delivery systems are still exposing development gains against climate and implementation shocks.",
-    "channels": [
-      "resilience",
-      "infrastructure",
-      "implementation"
-    ],
-    "linked_indicator_ids": [
-      "resilience_readiness",
-      "disaster_risk",
-      "implementation_capacity"
-    ],
-    "direction": "watch",
-    "impact_score": 6.2,
-    "source_label": "Curated weekly signal baseline",
-    "source_url": "https://sdgdiagnostics.data.undp.org/"
-  },
-  {
-    "id": "mar_news_trade",
-    "country_code": "MAR",
-    "date": "2026-04-01",
-    "headline": "Morocco trade and competitiveness signal",
-    "summary": "Morocco's export and competitiveness environment is showing strengthening transition readiness, with implications for jobs, foreign exchange, and fiscal space.",
-    "channels": [
-      "industry",
-      "trade",
-      "exports"
-    ],
-    "linked_indicator_ids": [
-      "export_readiness",
-      "readiness_index",
-      "quality_jobs_index"
-    ],
-    "direction": "steady",
-    "impact_score": 7.4,
-    "source_label": "Curated weekly signal baseline",
-    "source_url": "https://www.worldbank.org/"
-  },
-  {
-    "id": "mar_news_gender",
-    "country_code": "MAR",
-    "date": "2026-04-01",
-    "headline": "Morocco women and inclusion signal",
+    "headline": "Maldives women and inclusion signal",
     "summary": "Current labor and inclusion conditions suggest uneven translation from growth into women's economic participation and broader left-behind outcomes.",
     "channels": [
       "gender",
@@ -600,73 +493,10 @@
     "source_url": "https://ilostat.ilo.org/"
   },
   {
-    "id": "mar_news_resilience",
-    "country_code": "MAR",
+    "id": "mdv_news_resilience",
+    "country_code": "MDV",
     "date": "2026-04-01",
-    "headline": "Morocco resilience and continuity signal",
-    "summary": "Resilience-sensitive infrastructure and delivery systems are helping protect development gains against climate and implementation shocks.",
-    "channels": [
-      "resilience",
-      "infrastructure",
-      "implementation"
-    ],
-    "linked_indicator_ids": [
-      "resilience_readiness",
-      "disaster_risk",
-      "implementation_capacity"
-    ],
-    "direction": "steady",
-    "impact_score": 7.1,
-    "source_label": "Curated weekly signal baseline",
-    "source_url": "https://sdgdiagnostics.data.undp.org/"
-  },
-  {
-    "id": "ken_news_trade",
-    "country_code": "KEN",
-    "date": "2026-04-01",
-    "headline": "Kenya trade and competitiveness signal",
-    "summary": "Kenya's export and competitiveness environment is showing pressure on transition readiness, with implications for jobs, foreign exchange, and fiscal space.",
-    "channels": [
-      "industry",
-      "trade",
-      "exports"
-    ],
-    "linked_indicator_ids": [
-      "export_readiness",
-      "readiness_index",
-      "quality_jobs_index"
-    ],
-    "direction": "warning",
-    "impact_score": 6.8,
-    "source_label": "Curated weekly signal baseline",
-    "source_url": "https://www.worldbank.org/"
-  },
-  {
-    "id": "ken_news_gender",
-    "country_code": "KEN",
-    "date": "2026-04-01",
-    "headline": "Kenya women and inclusion signal",
-    "summary": "Current labor and inclusion conditions suggest improving translation from growth into women's economic participation and broader left-behind outcomes.",
-    "channels": [
-      "gender",
-      "jobs",
-      "inclusion"
-    ],
-    "linked_indicator_ids": [
-      "female_lfp",
-      "quality_jobs_index",
-      "inclusion_readiness"
-    ],
-    "direction": "steady",
-    "impact_score": 6.9,
-    "source_label": "Curated weekly signal baseline",
-    "source_url": "https://ilostat.ilo.org/"
-  },
-  {
-    "id": "ken_news_resilience",
-    "country_code": "KEN",
-    "date": "2026-04-01",
-    "headline": "Kenya resilience and continuity signal",
+    "headline": "Maldives resilience and continuity signal",
     "summary": "Resilience-sensitive infrastructure and delivery systems are still exposing development gains against climate and implementation shocks.",
     "channels": [
       "resilience",
@@ -810,11 +640,11 @@
     "source_url": "https://sdgdiagnostics.data.undp.org/"
   },
   {
-    "id": "mdv_news_trade",
-    "country_code": "MDV",
+    "id": "eth_news_trade",
+    "country_code": "ETH",
     "date": "2026-04-01",
-    "headline": "Maldives trade and competitiveness signal",
-    "summary": "Maldives's export and competitiveness environment is showing pressure on transition readiness, with implications for jobs, foreign exchange, and fiscal space.",
+    "headline": "Ethiopia trade and competitiveness signal",
+    "summary": "Ethiopia's export and competitiveness environment is showing pressure on transition readiness, with implications for jobs, foreign exchange, and fiscal space.",
     "channels": [
       "industry",
       "trade",
@@ -831,10 +661,73 @@
     "source_url": "https://www.worldbank.org/"
   },
   {
-    "id": "mdv_news_gender",
-    "country_code": "MDV",
+    "id": "eth_news_gender",
+    "country_code": "ETH",
     "date": "2026-04-01",
-    "headline": "Maldives women and inclusion signal",
+    "headline": "Ethiopia women and inclusion signal",
+    "summary": "Current labor and inclusion conditions suggest improving translation from growth into women's economic participation and broader left-behind outcomes.",
+    "channels": [
+      "gender",
+      "jobs",
+      "inclusion"
+    ],
+    "linked_indicator_ids": [
+      "female_lfp",
+      "quality_jobs_index",
+      "inclusion_readiness"
+    ],
+    "direction": "steady",
+    "impact_score": 6.9,
+    "source_label": "Curated weekly signal baseline",
+    "source_url": "https://ilostat.ilo.org/"
+  },
+  {
+    "id": "eth_news_resilience",
+    "country_code": "ETH",
+    "date": "2026-04-01",
+    "headline": "Ethiopia resilience and continuity signal",
+    "summary": "Resilience-sensitive infrastructure and delivery systems are still exposing development gains against climate and implementation shocks.",
+    "channels": [
+      "resilience",
+      "infrastructure",
+      "implementation"
+    ],
+    "linked_indicator_ids": [
+      "resilience_readiness",
+      "disaster_risk",
+      "implementation_capacity"
+    ],
+    "direction": "watch",
+    "impact_score": 6.2,
+    "source_label": "Curated weekly signal baseline",
+    "source_url": "https://sdgdiagnostics.data.undp.org/"
+  },
+  {
+    "id": "mar_news_trade",
+    "country_code": "MAR",
+    "date": "2026-04-01",
+    "headline": "Morocco trade and competitiveness signal",
+    "summary": "Morocco's export and competitiveness environment is showing strengthening transition readiness, with implications for jobs, foreign exchange, and fiscal space.",
+    "channels": [
+      "industry",
+      "trade",
+      "exports"
+    ],
+    "linked_indicator_ids": [
+      "export_readiness",
+      "readiness_index",
+      "quality_jobs_index"
+    ],
+    "direction": "steady",
+    "impact_score": 7.4,
+    "source_label": "Curated weekly signal baseline",
+    "source_url": "https://www.worldbank.org/"
+  },
+  {
+    "id": "mar_news_gender",
+    "country_code": "MAR",
+    "date": "2026-04-01",
+    "headline": "Morocco women and inclusion signal",
     "summary": "Current labor and inclusion conditions suggest uneven translation from growth into women's economic participation and broader left-behind outcomes.",
     "channels": [
       "gender",
@@ -852,11 +745,11 @@
     "source_url": "https://ilostat.ilo.org/"
   },
   {
-    "id": "mdv_news_resilience",
-    "country_code": "MDV",
+    "id": "mar_news_resilience",
+    "country_code": "MAR",
     "date": "2026-04-01",
-    "headline": "Maldives resilience and continuity signal",
-    "summary": "Resilience-sensitive infrastructure and delivery systems are still exposing development gains against climate and implementation shocks.",
+    "headline": "Morocco resilience and continuity signal",
+    "summary": "Resilience-sensitive infrastructure and delivery systems are helping protect development gains against climate and implementation shocks.",
     "channels": [
       "resilience",
       "infrastructure",
@@ -867,8 +760,8 @@
       "disaster_risk",
       "implementation_capacity"
     ],
-    "direction": "watch",
-    "impact_score": 6.2,
+    "direction": "steady",
+    "impact_score": 7.1,
     "source_label": "Curated weekly signal baseline",
     "source_url": "https://sdgdiagnostics.data.undp.org/"
   },
@@ -919,6 +812,132 @@
     "country_code": "PHL",
     "date": "2026-04-01",
     "headline": "Philippines resilience and continuity signal",
+    "summary": "Resilience-sensitive infrastructure and delivery systems are still exposing development gains against climate and implementation shocks.",
+    "channels": [
+      "resilience",
+      "infrastructure",
+      "implementation"
+    ],
+    "linked_indicator_ids": [
+      "resilience_readiness",
+      "disaster_risk",
+      "implementation_capacity"
+    ],
+    "direction": "watch",
+    "impact_score": 6.2,
+    "source_label": "Curated weekly signal baseline",
+    "source_url": "https://sdgdiagnostics.data.undp.org/"
+  },
+  {
+    "id": "geo_news_trade",
+    "country_code": "GEO",
+    "date": "2026-04-01",
+    "headline": "Georgia trade and competitiveness signal",
+    "summary": "Georgia's export and competitiveness environment is showing strengthening transition readiness, with implications for jobs, foreign exchange, and fiscal space.",
+    "channels": [
+      "industry",
+      "trade",
+      "exports"
+    ],
+    "linked_indicator_ids": [
+      "export_readiness",
+      "readiness_index",
+      "quality_jobs_index"
+    ],
+    "direction": "steady",
+    "impact_score": 7.4,
+    "source_label": "Curated weekly signal baseline",
+    "source_url": "https://www.worldbank.org/"
+  },
+  {
+    "id": "geo_news_gender",
+    "country_code": "GEO",
+    "date": "2026-04-01",
+    "headline": "Georgia women and inclusion signal",
+    "summary": "Current labor and inclusion conditions suggest improving translation from growth into women's economic participation and broader left-behind outcomes.",
+    "channels": [
+      "gender",
+      "jobs",
+      "inclusion"
+    ],
+    "linked_indicator_ids": [
+      "female_lfp",
+      "quality_jobs_index",
+      "inclusion_readiness"
+    ],
+    "direction": "steady",
+    "impact_score": 6.9,
+    "source_label": "Curated weekly signal baseline",
+    "source_url": "https://ilostat.ilo.org/"
+  },
+  {
+    "id": "geo_news_resilience",
+    "country_code": "GEO",
+    "date": "2026-04-01",
+    "headline": "Georgia resilience and continuity signal",
+    "summary": "Resilience-sensitive infrastructure and delivery systems are helping protect development gains against climate and implementation shocks.",
+    "channels": [
+      "resilience",
+      "infrastructure",
+      "implementation"
+    ],
+    "linked_indicator_ids": [
+      "resilience_readiness",
+      "disaster_risk",
+      "implementation_capacity"
+    ],
+    "direction": "steady",
+    "impact_score": 7.1,
+    "source_label": "Curated weekly signal baseline",
+    "source_url": "https://sdgdiagnostics.data.undp.org/"
+  },
+  {
+    "id": "khm_news_trade",
+    "country_code": "KHM",
+    "date": "2026-04-01",
+    "headline": "Cambodia trade and competitiveness signal",
+    "summary": "Cambodia's export and competitiveness environment is showing strengthening transition readiness, with implications for jobs, foreign exchange, and fiscal space.",
+    "channels": [
+      "industry",
+      "trade",
+      "exports"
+    ],
+    "linked_indicator_ids": [
+      "export_readiness",
+      "readiness_index",
+      "quality_jobs_index"
+    ],
+    "direction": "steady",
+    "impact_score": 7.4,
+    "source_label": "Curated weekly signal baseline",
+    "source_url": "https://www.worldbank.org/"
+  },
+  {
+    "id": "khm_news_gender",
+    "country_code": "KHM",
+    "date": "2026-04-01",
+    "headline": "Cambodia women and inclusion signal",
+    "summary": "Current labor and inclusion conditions suggest improving translation from growth into women's economic participation and broader left-behind outcomes.",
+    "channels": [
+      "gender",
+      "jobs",
+      "inclusion"
+    ],
+    "linked_indicator_ids": [
+      "female_lfp",
+      "quality_jobs_index",
+      "inclusion_readiness"
+    ],
+    "direction": "steady",
+    "impact_score": 6.9,
+    "source_label": "Curated weekly signal baseline",
+    "source_url": "https://ilostat.ilo.org/"
+  },
+  {
+    "id": "khm_news_resilience",
+    "country_code": "KHM",
+    "date": "2026-04-01",
+    "headline": "Cambodia resilience and continuity signal",
     "summary": "Resilience-sensitive infrastructure and delivery systems are still exposing development gains against climate and implementation shocks.",
     "channels": [
       "resilience",
@@ -999,11 +1018,11 @@
     "source_url": "https://sdgdiagnostics.data.undp.org/"
   },
   {
-    "id": "geo_news_trade",
-    "country_code": "GEO",
+    "id": "mng_news_trade",
+    "country_code": "MNG",
     "date": "2026-04-01",
-    "headline": "Georgia trade and competitiveness signal",
-    "summary": "Georgia's export and competitiveness environment is showing strengthening transition readiness, with implications for jobs, foreign exchange, and fiscal space.",
+    "headline": "Mongolia trade and competitiveness signal",
+    "summary": "Mongolia's export and competitiveness environment is showing pressure on transition readiness, with implications for jobs, foreign exchange, and fiscal space.",
     "channels": [
       "industry",
       "trade",
@@ -1014,16 +1033,16 @@
       "readiness_index",
       "quality_jobs_index"
     ],
-    "direction": "steady",
-    "impact_score": 7.4,
+    "direction": "warning",
+    "impact_score": 6.8,
     "source_label": "Curated weekly signal baseline",
     "source_url": "https://www.worldbank.org/"
   },
   {
-    "id": "geo_news_gender",
-    "country_code": "GEO",
+    "id": "mng_news_gender",
+    "country_code": "MNG",
     "date": "2026-04-01",
-    "headline": "Georgia women and inclusion signal",
+    "headline": "Mongolia women and inclusion signal",
     "summary": "Current labor and inclusion conditions suggest improving translation from growth into women's economic participation and broader left-behind outcomes.",
     "channels": [
       "gender",
@@ -1041,11 +1060,11 @@
     "source_url": "https://ilostat.ilo.org/"
   },
   {
-    "id": "geo_news_resilience",
-    "country_code": "GEO",
+    "id": "mng_news_resilience",
+    "country_code": "MNG",
     "date": "2026-04-01",
-    "headline": "Georgia resilience and continuity signal",
-    "summary": "Resilience-sensitive infrastructure and delivery systems are helping protect development gains against climate and implementation shocks.",
+    "headline": "Mongolia resilience and continuity signal",
+    "summary": "Resilience-sensitive infrastructure and delivery systems are still exposing development gains against climate and implementation shocks.",
     "channels": [
       "resilience",
       "infrastructure",
@@ -1056,8 +1075,8 @@
       "disaster_risk",
       "implementation_capacity"
     ],
-    "direction": "steady",
-    "impact_score": 7.1,
+    "direction": "watch",
+    "impact_score": 6.2,
     "source_label": "Curated weekly signal baseline",
     "source_url": "https://sdgdiagnostics.data.undp.org/"
   },
@@ -1125,6 +1144,69 @@
     "source_url": "https://sdgdiagnostics.data.undp.org/"
   },
   {
+    "id": "ken_news_trade",
+    "country_code": "KEN",
+    "date": "2026-04-01",
+    "headline": "Kenya trade and competitiveness signal",
+    "summary": "Kenya's export and competitiveness environment is showing pressure on transition readiness, with implications for jobs, foreign exchange, and fiscal space.",
+    "channels": [
+      "industry",
+      "trade",
+      "exports"
+    ],
+    "linked_indicator_ids": [
+      "export_readiness",
+      "readiness_index",
+      "quality_jobs_index"
+    ],
+    "direction": "warning",
+    "impact_score": 6.8,
+    "source_label": "Curated weekly signal baseline",
+    "source_url": "https://www.worldbank.org/"
+  },
+  {
+    "id": "ken_news_gender",
+    "country_code": "KEN",
+    "date": "2026-04-01",
+    "headline": "Kenya women and inclusion signal",
+    "summary": "Current labor and inclusion conditions suggest improving translation from growth into women's economic participation and broader left-behind outcomes.",
+    "channels": [
+      "gender",
+      "jobs",
+      "inclusion"
+    ],
+    "linked_indicator_ids": [
+      "female_lfp",
+      "quality_jobs_index",
+      "inclusion_readiness"
+    ],
+    "direction": "steady",
+    "impact_score": 6.9,
+    "source_label": "Curated weekly signal baseline",
+    "source_url": "https://ilostat.ilo.org/"
+  },
+  {
+    "id": "ken_news_resilience",
+    "country_code": "KEN",
+    "date": "2026-04-01",
+    "headline": "Kenya resilience and continuity signal",
+    "summary": "Resilience-sensitive infrastructure and delivery systems are still exposing development gains against climate and implementation shocks.",
+    "channels": [
+      "resilience",
+      "infrastructure",
+      "implementation"
+    ],
+    "linked_indicator_ids": [
+      "resilience_readiness",
+      "disaster_risk",
+      "implementation_capacity"
+    ],
+    "direction": "watch",
+    "impact_score": 6.2,
+    "source_label": "Curated weekly signal baseline",
+    "source_url": "https://sdgdiagnostics.data.undp.org/"
+  },
+  {
     "id": "lka_news_trade",
     "country_code": "LKA",
     "date": "2026-04-01",
@@ -1171,69 +1253,6 @@
     "country_code": "LKA",
     "date": "2026-04-01",
     "headline": "Sri Lanka resilience and continuity signal",
-    "summary": "Resilience-sensitive infrastructure and delivery systems are still exposing development gains against climate and implementation shocks.",
-    "channels": [
-      "resilience",
-      "infrastructure",
-      "implementation"
-    ],
-    "linked_indicator_ids": [
-      "resilience_readiness",
-      "disaster_risk",
-      "implementation_capacity"
-    ],
-    "direction": "watch",
-    "impact_score": 6.2,
-    "source_label": "Curated weekly signal baseline",
-    "source_url": "https://sdgdiagnostics.data.undp.org/"
-  },
-  {
-    "id": "mng_news_trade",
-    "country_code": "MNG",
-    "date": "2026-04-01",
-    "headline": "Mongolia trade and competitiveness signal",
-    "summary": "Mongolia's export and competitiveness environment is showing pressure on transition readiness, with implications for jobs, foreign exchange, and fiscal space.",
-    "channels": [
-      "industry",
-      "trade",
-      "exports"
-    ],
-    "linked_indicator_ids": [
-      "export_readiness",
-      "readiness_index",
-      "quality_jobs_index"
-    ],
-    "direction": "warning",
-    "impact_score": 6.8,
-    "source_label": "Curated weekly signal baseline",
-    "source_url": "https://www.worldbank.org/"
-  },
-  {
-    "id": "mng_news_gender",
-    "country_code": "MNG",
-    "date": "2026-04-01",
-    "headline": "Mongolia women and inclusion signal",
-    "summary": "Current labor and inclusion conditions suggest improving translation from growth into women's economic participation and broader left-behind outcomes.",
-    "channels": [
-      "gender",
-      "jobs",
-      "inclusion"
-    ],
-    "linked_indicator_ids": [
-      "female_lfp",
-      "quality_jobs_index",
-      "inclusion_readiness"
-    ],
-    "direction": "steady",
-    "impact_score": 6.9,
-    "source_label": "Curated weekly signal baseline",
-    "source_url": "https://ilostat.ilo.org/"
-  },
-  {
-    "id": "mng_news_resilience",
-    "country_code": "MNG",
-    "date": "2026-04-01",
-    "headline": "Mongolia resilience and continuity signal",
     "summary": "Resilience-sensitive infrastructure and delivery systems are still exposing development gains against climate and implementation shocks.",
     "channels": [
       "resilience",
